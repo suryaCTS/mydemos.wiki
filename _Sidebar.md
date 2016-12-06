@@ -1,1 +1,0 @@
-[https://www.bennadel.com/blog/2597-preloading-images-in-angularjs-with-promises.htm](1st link)
